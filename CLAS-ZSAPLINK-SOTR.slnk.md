@@ -1,0 +1,1 @@
+With this plugin, it will be possible to include OTR texts fro package.
