@@ -1,0 +1,3 @@
+This project is to host some of the available plugins for the SAPlink project. Some plugins may be available to download from alternate site locations. Go to the [SAPlink plugin list wiki page](https://github.com/sapmentors/SAPlink/wiki/SAPlink-plugin-list) for a full list.
+
+To download the latest Version of all plugins collected in this project please navigate in the [Code](https://github.com/sapmentors/SAPlink-plugins) to the folder "build" where you can find SAPlink-plugins_Daily.nugg.zip which is the always latest and greatest. 
